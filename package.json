@@ -1,0 +1,17 @@
+{
+  "name": "ai-discourse-atlas",
+  "version": "0.9.0",
+  "private": true,
+  "description": "Interactive atlas of how 25 countries discussed AI in ISO week 2026-W40 (Sciences Po, Investigating with AI).",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "node scripts/serve.mjs site",
+    "check": "node scripts/check-data.mjs && python3 pipeline/top_terms.py --check",
+    "test": "node scripts/run-tests.mjs",
+    "verify": "npm run check && npm test && python3 pipeline/test_top_terms.py",
+    "top-terms": "python3 pipeline/top_terms.py"
+  }
+}

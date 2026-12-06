@@ -1,0 +1,26 @@
+iso3,name,income,coverage_news,coverage_feeds,coverage_forums,notes
+ARG,Argentina,UMC,full,full,reddit,
+AUS,Australia,HIC,full,full,reddit,
+BRA,Brazil,UMC,full,full,reddit,
+CAN,Canada,HIC,full,full,reddit,
+CHN,China,UMC,full,partial,partial,"Domestic platforms without open research access are excluded, and YouTube and Reddit are blocked in the mainland, so China-attributed feed and forum content mostly reflects state media and diaspora accounts."
+DEU,Germany,HIC,full,full,reddit,
+EGY,Egypt,LMC,,full,reddit,
+ETH,Ethiopia,LIC,,full,reddit,
+FRA,France,HIC,full,full,reddit,
+GBR,United Kingdom,HIC,full,full,reddit,
+IDN,Indonesia,UMC,full,full,reddit,
+IND,India,LMC,full,full,reddit,
+ITA,Italy,HIC,full,full,reddit,
+JPN,Japan,HIC,full,full,national,"National forum venues: Yahoo! Chiebukuro and Yahoo! News Japan comments, alongside Reddit."
+KOR,South Korea,HIC,full,full,national,"National forum venues: Naver and Daum news comments, alongside Reddit."
+MEX,Mexico,UMC,full,full,reddit,
+NGA,Nigeria,LMC,,full,national,"National forum venue: Nairaland, alongside Reddit."
+PAK,Pakistan,LMC,,full,reddit,
+RUS,Russia,HIC,partial,,reddit,"Eight sanctioned state outlets are held out of the news frame, so news coverage is partial."
+SAU,Saudi Arabia,HIC,full,full,reddit,
+TUR,Turkey,UMC,full,full,national,"National forum venue: Ekşi Sözlük, alongside Reddit."
+UGA,Uganda,LIC,,full,reddit,
+USA,United States,HIC,full,full,reddit,
+VNM,Vietnam,UMC,,full,reddit,
+ZAF,South Africa,UMC,full,full,reddit,

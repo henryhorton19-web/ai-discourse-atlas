@@ -1,0 +1,26 @@
+# Dependencies (the project has none, but optional tools may create these)
+node_modules/
+package-lock.json
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Analysis outputs. These are aggregates, so you MAY commit them by deleting the next line.
+analysis-output/
+
+# NEVER commit record-level data, raw text, pseudonym keys or secrets.
+*.parquet
+raw/
+records/
+private/
+*.key
+.env
+site.bak-1.6/

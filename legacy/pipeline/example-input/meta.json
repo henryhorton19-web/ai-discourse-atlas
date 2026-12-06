@@ -1,0 +1,33 @@
+{
+  "week": "2026-W40",
+  "window": {
+    "start": "2026-09-28T00:00:00Z",
+    "end": "2026-10-05T00:00:00Z"
+  },
+  "runs": {
+    "news": "aiframe-synthetic",
+    "feeds": "feedharvest-synthetic",
+    "forums": "forumharvest-synthetic"
+  },
+  "config_hashes": {
+    "queries": "synthetic",
+    "codebook": "synthetic"
+  },
+  "codebook_version": "0.1-draft",
+  "models": [
+    {
+      "role": "coder_a",
+      "name": "to be recorded"
+    },
+    {
+      "role": "coder_b",
+      "name": "to be recorded"
+    }
+  ],
+  "examples": {
+    "k_engaged": 20,
+    "k_typical": 20,
+    "extract_max": 150,
+    "publish_feeds_examples": false
+  }
+}

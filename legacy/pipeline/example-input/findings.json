@@ -1,0 +1,74 @@
+[
+  {
+    "id": "H1",
+    "title": "Middle-income optimism",
+    "hypothesis": "Online stance towards AI is more positive in upper-middle and lower-middle income countries than in high-income countries.",
+    "test": "Supported if the middle-income median exceeds the high-income median in at least two channels, with non-overlapping bootstrap intervals.",
+    "verdict": "pending",
+    "summary": "",
+    "evidence": "",
+    "views": [
+      {
+        "label": "Feeds",
+        "view": "m=stance&ch=feeds"
+      },
+      {
+        "label": "Forums",
+        "view": "m=stance&ch=forums"
+      }
+    ]
+  },
+  {
+    "id": "H2",
+    "title": "Different frames",
+    "hypothesis": "News leans on economic, governance and competition frames; public discussion leans on jobs, usefulness and risk.",
+    "test": "Supported if frame shares differ in the predicted direction in most triangulated countries.",
+    "verdict": "pending",
+    "summary": "",
+    "evidence": "",
+    "views": [
+      {
+        "label": "Economic frame in news",
+        "view": "m=frame&f=econ&ch=news"
+      },
+      {
+        "label": "Jobs frame in forums",
+        "view": "m=frame&f=labour&ch=forums"
+      }
+    ]
+  },
+  {
+    "id": "H3",
+    "title": "Industrial-priority gap",
+    "hypothesis": "The media and public gap is larger where AI is framed as a national industrial priority.",
+    "test": "Supported if gap ranks correlate with an index of national AI strategy prominence.",
+    "verdict": "pending",
+    "summary": "",
+    "evidence": "",
+    "views": [
+      {
+        "label": "Gap with forums",
+        "view": "m=gap&ch=forums"
+      },
+      {
+        "label": "Gap with feeds",
+        "view": "m=gap&ch=feeds"
+      }
+    ]
+  },
+  {
+    "id": "H4",
+    "title": "Real or platform effect",
+    "hypothesis": "Country differences shrink, but do not disappear, once channel and author type are held constant.",
+    "test": "If differences vanish within channels, the cross-national pattern is a platform effect.",
+    "verdict": "pending",
+    "summary": "",
+    "evidence": "",
+    "views": [
+      {
+        "label": "Channel glyphs",
+        "view": "m=stance&g=1"
+      }
+    ]
+  }
+]

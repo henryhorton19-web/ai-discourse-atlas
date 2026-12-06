@@ -1,0 +1,42 @@
+{
+  "_about": "Project word lists for pipeline/top_terms.py. Every list under 'drop' is removed from every shard, on top of the stopwords-iso lists. 'keep' words are never removed by a stopword list, because they carry the study's frames (work and jobs) or complete a place name. 'zh_function_chars' are Chinese function characters: a Chinese character pair containing one is dropped.",
+  "drop": {
+    "page_furniture": [
+      "discussion", "discussions", "forum", "forums", "thread", "threads", "post", "posts", "comment", "comments", "reply", "replies",
+      "subreddit", "reddit", "removed", "deleted", "bot", "bots", "automatically", "performed", "compose", "moderators", "modmail", "mod",
+      "action", "concerns", "contact", "message", "read", "published", "ist",
+      "url", "user", "users", "email", "phone", "http", "https", "www", "com", "html", "amp",
+      "shorts", "subscribe", "follow", "watch", "channel", "video", "videos",
+      "youtube", "instagram", "facebook", "tiktok", "telegram", "twitter", "whatsapp",
+      "canal", "canale", "kanal", "suscríbete", "suscribete", "inscreva", "iscriviti", "abone", "abonnez", "abonnieren",
+      "vídeo", "vídeos", "vidéo", "vidéos", "videoda", "видео", "канал", "канале", "فيديو", "الفيديو", "القناة", "チャンネル", "動画", "영상",
+      "読者会員", "利用料無料", "登録", "閲覧", "完了"
+    ],
+    "ai_words": [
+      "artificial", "intelligence", "artificialintelligence",
+      "inteligencia", "inteligenciaartificial", "inteligência", "inteligênciaartificial", "artificiale", "intelligenza", "intelligenzaartificiale",
+      "intelligenceartificielle", "artificielle", "künstliche", "intelligenz", "künstlicheintelligenz",
+      "yapay", "zeka", "zekâ", "zekanın", "yapayzeka", "kecerdasan", "buatan", "kecerdasanbuatan",
+      "искусственный", "искусственного", "искусственным", "искусственному", "интеллект", "интеллекта", "интеллектом", "интеллекту",
+      "искусственныйинтеллект", "нейросеть", "нейросети", "нейросетей", "нейросетью", "нейросетями",
+      "الذكاء", "الاصطناعي", "الاصطناعية", "ذكاء", "اصطناعي", "بالذكاء", "للذكاء",
+      "人工智能", "人工", "工智", "智能", "人工知能", "인공지능", "trí", "tuệ", "nhân", "tạo"
+    ],
+    "filler": [
+      "people", "time", "lot", "stuff", "lol", "bro", "yeah", "gonna", "literally", "real", "guys", "thanks",
+      "vos", "pra", "vou", "gente",
+      "aja", "udah", "gitu", "kalo", "kayak", "nya", "pake", "sih", "banget", "dapet", "bikin", "gak", "yg", "dgn",
+      "nin", "nın", "nun", "nün", "den", "dan", "ten", "tan", "deki", "daki", "ini", "ını", "yla", "yle",
+      "انا", "يعني", "ايه", "جدا", "اللي", "الي", "ممكن", "حاجه", "عندي", "منه", "شيء", "احس", "صرت", "عشان", "عنده", "بدون",
+      "وأضاف", "أنه", "عبر", "أحد", "إليها", "تكون", "فقط",
+      "있습니다", "있는", "있다", "있다는", "있도록", "말했다", "밝혔다", "설명했다", "했다", "한다", "등을", "것은", "것이다", "위해", "같은", "대한", "통해", "이번"
+    ]
+  },
+  "keep": [
+    "work", "works", "worker", "workers", "job", "jobs",
+    "trabajo", "trabajos", "trabajadores", "trabalho", "trabalhos", "trabalhadores",
+    "travail", "travailleurs", "arbeit", "lavoro", "работа", "работы", "pekerjaan",
+    "buenos"
+  ],
+  "zh_function_chars": "的了在是也都而与着或这那就不和有我你他她它们吗呢吧啊很还又被把让给从于之其并但却所已将每该此"
+}
